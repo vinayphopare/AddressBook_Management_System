@@ -30,5 +30,6 @@ A simple **C-based Address Book Management System** to manage contact informatio
 gcc *.c
 ./a.out
 
+
 ## Author
-Vinay Phopare
+**Vinay Phopare**
